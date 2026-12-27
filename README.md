@@ -241,7 +241,7 @@ If I'm not working on something, there's a decent chance I'm either playing it, 
 
 ## `find me`
 
-**Discord** · `silentlag`
+**Discord** · `lullavyn`
 **osu!** · [`sophia`](https://osu.ppy.sh/users/sophia)
 
 <br>
